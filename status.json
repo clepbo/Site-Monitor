@@ -9,13 +9,13 @@
     "up": false,
     "detail": "TimeoutError: The read operation timed out",
     "down_since": 1795705581.4478047,
-    "last_alert": 1795705581.4478047
+    "last_alert": 1795736705.77201
   },
   "https://moatviewapartments.com/": {
     "name": "Moatview Apartments",
     "up": false,
     "detail": "TimeoutError: The read operation timed out",
     "down_since": 1795705581.4478047,
-    "last_alert": 1795705581.4478047
+    "last_alert": 1795736705.77201
   }
 }
