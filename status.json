@@ -6,12 +6,16 @@
   },
   "https://ehfoundation.africa/": {
     "name": "Esangbedo Humanitarian Foundation (EHF)",
-    "up": true,
-    "detail": "HTTP 200"
+    "up": false,
+    "detail": "TimeoutError: The read operation timed out",
+    "down_since": 1795705581.4478047,
+    "last_alert": 1795705581.4478047
   },
   "https://moatviewapartments.com/": {
     "name": "Moatview Apartments",
-    "up": true,
-    "detail": "HTTP 200"
+    "up": false,
+    "detail": "TimeoutError: The read operation timed out",
+    "down_since": 1795705581.4478047,
+    "last_alert": 1795705581.4478047
   }
 }
