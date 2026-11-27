@@ -11,7 +11,9 @@
   },
   "https://moatviewapartments.com/": {
     "name": "Moatview Apartments",
-    "up": true,
-    "detail": "HTTP 200"
+    "up": false,
+    "detail": "TimeoutError: The read operation timed out",
+    "down_since": 1795792768.7810466,
+    "last_alert": 1795792768.7810466
   }
 }
